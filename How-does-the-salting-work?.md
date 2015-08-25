@@ -8,3 +8,5 @@ The string which gets hashed: `c163a3a8461967c1b0a5f646d2ca26332586e8fa795e7e940
 Result (SHA-1): `f74808e61bdf6302dd9c4ae92b7b356ed46f149a`
 
 Note: It's required to save the salt for each user in a database with the hashed password. When the user wants to log in, you have to make sure, that you use the saved salt for hashing the input of the user.
+
+A PHP example can be found here: https://github.com/mschnitzer/hashlib/wiki/Login-via-PHP
