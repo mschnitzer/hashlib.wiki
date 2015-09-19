@@ -1,7 +1,7 @@
 ## Login via PHP
 Most control panels are written in PHP. So it's necessary to know, how to hash the user inputs properly. For this example, we use the hashing algorithm `sha512` with the salting function and a MySQL database connection.
 
-```
+```php
 <?php
  $mysqli = mysqli_init();
  $mysqli->real_connect('127.0.0.1', 'user', 'password', 'database');
